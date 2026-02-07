@@ -1,0 +1,12 @@
+/home/zby/CsharpSpace/RaveBuilder/ViewModels/MainViewModel.cs(43,32): warning CS0067: The event 'RelayCommand<T>.CanExecuteChanged' is never used [/home/zby/CsharpSpace/RaveBuilder/RaveBuilder.csproj]
+[配置] 敏感词过滤: 已启用
+[配置] 敏感词库: violence(28), pornography(26), illegal(22), politics(30), discrimination(19), insult(16), other(10)
+
+正在从 https://www.xiaohongshu.com/search_result?keyword=%E6%8A%BD%E8%B1%A1%E6%96%87%E6%A1%88&source=web_explore_feed 爬取抽象文案...
+正在爬取网页: https://www.xiaohongshu.com/search_result?keyword=%E6%8A%BD%E8%B1%A1%E6%96%87%E6%A1%88&source=web_explore_feed
+通用爬取错误: Response status code does not indicate success: 301 (Moved Permanently).
+从网页提取到 0 条原始文本
+过滤后得到 0 条抽象发疯文案
+从 Data/crawled_data.json 加载了 74 条语料
+语料保存完成: 新增 0 条，总计 74 条
+成功爬取并保存 0 条文案。

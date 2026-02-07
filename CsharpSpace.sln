@@ -1,0 +1,35 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RaveBuilder", "RaveBuilder\RaveBuilder.csproj", "{C1592D94-31A8-5C90-B557-585AC22A11AD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "RaveBuilderWeb", "RaveBuilderWeb", "{7790EE2B-3ACC-D7B2-1FA0-D0D48EC93B7D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RaveBuilderWeb", "RaveBuilderWeb\RaveBuilderWeb\RaveBuilderWeb.csproj", "{EB53BC4F-79BF-6DC4-80A2-6C100E949B23}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C1592D94-31A8-5C90-B557-585AC22A11AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1592D94-31A8-5C90-B557-585AC22A11AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1592D94-31A8-5C90-B557-585AC22A11AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1592D94-31A8-5C90-B557-585AC22A11AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EB53BC4F-79BF-6DC4-80A2-6C100E949B23}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB53BC4F-79BF-6DC4-80A2-6C100E949B23}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB53BC4F-79BF-6DC4-80A2-6C100E949B23}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB53BC4F-79BF-6DC4-80A2-6C100E949B23}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{EB53BC4F-79BF-6DC4-80A2-6C100E949B23} = {7790EE2B-3ACC-D7B2-1FA0-D0D48EC93B7D}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5D354B60-A7AC-4280-A77D-4B29EE1E5EC1}
+	EndGlobalSection
+EndGlobal

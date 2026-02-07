@@ -1,0 +1,570 @@
+[
+  {
+    "pattern": "我{laugh_state}，{laugh_result}，{crazy_action}，{metaphor}，{ending}{punctuation}",
+    "slots": [
+      "laugh_state",
+      "laugh_result",
+      "crazy_action",
+      "metaphor",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "{opener_question}？{reason}，只有我这样的废物才有时间发疯，{ending}{punctuation}",
+    "slots": [
+      "opener_question",
+      "reason",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "{opener_wonder}，我{situation}的时候，{laugh_result}，{reversal}，{ending}{punctuation}",
+    "slots": [
+      "opener_wonder",
+      "situation",
+      "laugh_result",
+      "reversal",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "{opener_laugh}，我笑到{laugh_result}，{crazy_action}，{metaphor}，{ending}{punctuation}",
+    "slots": [
+      "opener_laugh",
+      "laugh_result",
+      "crazy_action",
+      "metaphor",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "{person}问我为什么发疯，{reason}，你们不懂发疯的快乐，{ending}{punctuation}",
+    "slots": [
+      "person",
+      "reason",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "我从小就与众不同，别人都在进步，只有我在原地发疯，{ending}{punctuation}",
+    "slots": [
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "我{laugh_state}，{laugh_result}，{person}以为我疯了，{reversal}，{ending}{punctuation}",
+    "slots": [
+      "laugh_state",
+      "laugh_result",
+      "person",
+      "reversal",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "{opener_question}？你以为我像你们一样正常？我从小就会发疯，{reason}，{ending}{punctuation}",
+    "slots": [
+      "opener_question",
+      "reason",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "今天{situation}，笑到{laugh_result}，{metaphor}，{person}都被我吓到了，{ending}{punctuation}",
+    "slots": [
+      "situation",
+      "laugh_result",
+      "metaphor",
+      "person",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "{opener_wonder}，我笑到{laugh_result}，{crazy_action}，别人以为我在街头卖艺给我丢了几块钱，{ending}{punctuation}",
+    "slots": [
+      "opener_wonder",
+      "laugh_result",
+      "crazy_action",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "我不是在发疯，我是在用另一种方式表达智慧，{person}不懂，{ending}{punctuation}",
+    "slots": [
+      "person",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "我{laugh_state}，{laugh_result}，{crazy_action}，路过肯德基差点被抓去做吮指原味鸡，{ending}{punctuation}",
+    "slots": [
+      "laugh_state",
+      "laugh_result",
+      "crazy_action",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "{opener_wonder}，{person}看到我发疯的样子，{person_reaction}，{ending}{punctuation}",
+    "slots": [
+      "opener_wonder",
+      "person",
+      "person_reaction",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "我今天{situation}，结果{laugh_result}，{person}说我{metaphor}，{ending}{punctuation}",
+    "slots": [
+      "situation",
+      "laugh_result",
+      "person",
+      "metaphor",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "我{laugh_state}，{laugh_result}，{person}吓得报警了，警察来了看我{situation}也跟着笑，{ending}{punctuation}",
+    "slots": [
+      "laugh_state",
+      "laugh_result",
+      "person",
+      "situation",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "{opener_wonder}，我发疯的样子{metaphor}，{person}{person_reaction}，{ending}{punctuation}",
+    "slots": [
+      "opener_wonder",
+      "metaphor",
+      "person",
+      "person_reaction",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "有人说我不正常，{reason}，{person}看到我都绕着走，{ending}{punctuation}",
+    "slots": [
+      "reason",
+      "person",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "我今天{mood_state}，{situation}，{laugh_result}，{wild_thought}，{ending}{punctuation}",
+    "slots": [
+      "mood_state",
+      "situation",
+      "laugh_result",
+      "wild_thought",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "{time_phrase}，我{situation}，{laugh_state}，{crazy_action}，{person}都看呆了，{ending}{punctuation}",
+    "slots": [
+      "time_phrase",
+      "situation",
+      "laugh_state",
+      "crazy_action",
+      "person",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "我跟你们说，{wild_thought}，{reason}，{person}都说我{metaphor}，{ending}{punctuation}",
+    "slots": [
+      "wild_thought",
+      "reason",
+      "person",
+      "metaphor",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "{opener_wonder}，我发现{discovery}，{laugh_result}，从此走上了发疯的不归路，{ending}{punctuation}",
+    "slots": [
+      "opener_wonder",
+      "discovery",
+      "laugh_result",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "我{laugh_state}，差点{extreme_result}，{person}问我怎么了，我说{reply}，{ending}{punctuation}",
+    "slots": [
+      "laugh_state",
+      "extreme_result",
+      "person",
+      "reply",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "你们不懂，{wild_thought}，{reason}，我已经{mood_state}了，{ending}{punctuation}",
+    "slots": [
+      "wild_thought",
+      "reason",
+      "mood_state",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "{opener_laugh}，我{situation}的时候{laugh_result}，{metaphor}，{ending}{punctuation}",
+    "slots": [
+      "opener_laugh",
+      "situation",
+      "laugh_result",
+      "metaphor",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "我现在的精神状态就是：{mood_state}，{wild_thought}，{ending}{punctuation}",
+    "slots": [
+      "mood_state",
+      "wild_thought",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "{time_phrase}看到{trigger}，直接{laugh_state}，{laugh_result}，{ending}{punctuation}",
+    "slots": [
+      "time_phrase",
+      "trigger",
+      "laugh_state",
+      "laugh_result",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "我严重怀疑{person}在监视我发疯，{reason}，每次我{situation}，{person_reaction}，{ending}{punctuation}",
+    "slots": [
+      "person",
+      "reason",
+      "situation",
+      "person_reaction",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "救命！{trigger}太好笑了，我{laugh_state}，{crazy_action}，{person}都被我传染了，{ending}{punctuation}",
+    "slots": [
+      "trigger",
+      "laugh_state",
+      "crazy_action",
+      "person",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "我宣布：{wild_thought}！{reason}，{person}表示不理解，但我不在乎，{ending}{punctuation}",
+    "slots": [
+      "wild_thought",
+      "reason",
+      "person",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "听说{rumor}，我直接{laugh_state}，{metaphor}，{ending}{punctuation}",
+    "slots": [
+      "rumor",
+      "laugh_state",
+      "metaphor",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "我{mood_state}的时候就喜欢{crazy_hobby}，{reason}，{ending}{punctuation}",
+    "slots": [
+      "mood_state",
+      "crazy_hobby",
+      "reason",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "{opener_wonder}，原来{discovery}，我{laugh_state}，{crazy_action}，{ending}{punctuation}",
+    "slots": [
+      "opener_wonder",
+      "discovery",
+      "laugh_state",
+      "crazy_action",
+      "ending",
+      "punctuation"
+    ]
+  },
+  {
+    "pattern": "我今天{situation}，{laugh_result}，{metaphor}，{crazy_action}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "{opener_wonder}，{discovery}，我{laugh_state}，{reversal}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "有人说{rumor}，我直接{crazy_action}，{laugh_result}，{metaphor}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "我{mood_state}的时候{crazy_hobby}，{reason}，你们懂个屁，{ending}{punctuation}"
+  },
+  {
+    "pattern": "{person}看到我发疯，{reaction}，但我{persistence}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "刚才{event}，我{laugh_state}，{crazy_action}，{metaphor}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "为什么{opener_question}？{reason}，发疯使我快乐，{ending}{punctuation}"
+  },
+  {
+    "pattern": "我宣布：{declaration}！{reason}，{reversal}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "{time_phrase}，{event}，{laugh_result}，{crazy_action}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "据说{rumor}，所以我{crazy_action}，{laugh_result}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "{opener_laugh}，{laugh_result}，{person}都{reaction}，{reversal}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "我严重怀疑{suspicion}，{reason}，{crazy_action}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "{place}的时候，{event}，{laugh_result}，{metaphor}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "今天我{situation}，{discovery}，{laugh_state}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "有一次{event}，{laugh_result}，{person}以为{misunderstanding}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "我跟你们说，{confession}，{reason}，这就是发疯的魅力，{ending}{punctuation}"
+  },
+  {
+    "pattern": "别问，问就是{excuse}，{reason}，{crazy_action}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "{opener_wonder}，{discovery}，{person}问我{question}，我说{answer}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "你们知道吗，{confession}，{laugh_result}，{reversal}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "昨天{time_phrase}，{event}，{crazy_action}，{person}都吓傻了，{ending}{punctuation}"
+  },
+  {
+    "pattern": "不是，{opener_question}？{reason}，我{laugh_state}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "我{mood_state}的样子{metaphor}，{person}说{comment}，但{persistence}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "{opener_laugh}，我{crazy_action}，{laugh_result}，{person}表示{reaction}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "据我观察，{discovery}，所以{reason}，{crazy_action}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "{place}，{event}，{laugh_result}，{person}以为{misunderstanding}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "你问我{question}？我说{answer}！{reason}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "我现在的状态是：{mood_state}，{crazy_hobby}，{person}不理解，{ending}{punctuation}"
+  },
+  {
+    "pattern": "{time_phrase}发疯的我，{crazy_action}，{laugh_result}，{metaphor}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "有没有人发现，{discovery}，{reason}，{laugh_state}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "实话告诉你们，{confession}，{crazy_action}，{person}都{reaction}了，{ending}{punctuation}"
+  },
+  {
+    "pattern": "听我说，{rumor}，我{laugh_state}，{crazy_action}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "我觉得{opinion}，{reason}，{laugh_result}，{metaphor}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "{opener_wonder}，{event}，{laugh_result}，{person}说{comment}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "谁能告诉我，{opener_question}？{reason}，{crazy_action}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "我今天又{situation}了，{laugh_state}，{reversal}，{person}都看傻了，{ending}{punctuation}"
+  },
+  {
+    "pattern": "说实话，{confession}，{reason}，{laugh_result}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "{place}的我，{crazy_action}，{person}问{question}，{answer}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "我承认，{confession}，但{persistence}，{laugh_result}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "有件事{opener_wonder}，{discovery}，{crazy_action}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "{opener_laugh}，{event}，{laugh_result}，{person}以为我{misunderstanding}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "你们永远不知道，{confession}，{reason}，{crazy_action}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "我{mood_state}时的爱好是{crazy_hobby}，{reason}，{laugh_result}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "{time_phrase}，我在{place}，{event}，{laugh_state}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "重要通知：{declaration}！{reason}，{crazy_action}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "我发现一个秘密，{discovery}，{laugh_result}，{person}都不信，{ending}{punctuation}"
+  },
+  {
+    "pattern": "{person}总说{comment}，但我{persistence}，{reason}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "今日发疯指南：{crazy_hobby}，{reason}，{laugh_result}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "有人问{question}，我的回答是{answer}，{crazy_action}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "我最近迷上了{crazy_hobby}，{reason}，{person}表示{reaction}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "不得不说，{opinion}，{laugh_result}，{crazy_action}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "{absurd_claim}，我敢保证{percentage}的人都不知道{thing}是什么。{story_intro}，{exaggeration}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "谢谢{person}，祝你{blessing_stack}{punctuation}"
+  },
+  {
+    "pattern": "我知道你，你每次{situation}都说{excuse}，{observer}说你{positive_label}，实际上你{truth}{punctuation}"
+  },
+  {
+    "pattern": "{personality}的人需要{solution_type}人民币，{reason}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "以后{action}能{demand}吗，我{innocent_action}结果发现{misunderstanding}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "我必须要{goal}了，{event_intro}，{embarrassing_result}，{self_mockery}{punctuation}"
+  },
+  {
+    "pattern": "虽然我不是{profession}，但我还是要{action}，{waste_advice}，因为我一开始就说过了，我不是{profession}{punctuation}"
+  },
+  {
+    "pattern": "{topic}，{absurd_interpretation}，在中国传统文化中，{forced_explanation}，{ridiculous_conclusion}{punctuation}"
+  },
+  {
+    "pattern": "你不妨试着{suggestion}，{trait_description}，{benefit}，只要你{condition}，他就{response}{punctuation}"
+  },
+  {
+    "pattern": "不{refuse_action}哈{address}，不好意思，我{identity_claim}，我平时{normal_behavior}已经是最大的尺度了，希望你理解，但{accept_condition}我能接受，{extent}{punctuation}"
+  },
+  {
+    "pattern": "{food}还没{action}就{accident}了，我{reaction}又{contradictory_action}了，因为{absurd_reason}{punctuation}"
+  },
+  {
+    "pattern": "谢谢你没有{negative_action}我，我一个{humble_identity}，在{lowly_work}，在这个世界里{self_deprecation}，{grateful}{punctuation}"
+  },
+  {
+    "pattern": "我感觉我是{fantasy_identity}，第一我{trait1}，第二我{trait2}，第三{trait3}，第四{trait4}，第五{arrogant_claim}{punctuation}"
+  },
+  {
+    "pattern": "我觉得跟{thing1}比起来，一个人的{thing2}更为重要，{reasoning}，而{thing1}正人就只能成为我的{relationship}了{punctuation}"
+  },
+  {
+    "pattern": "你这个{topic}太过火了，应该立刻{cooking_steps}，这样一道美味的{dish}就做好了{punctuation}"
+  },
+  {
+    "pattern": "可是我一直都在{hobby}啊，到时候你来我家，我负责{my_role}你负责{your_role}，我们就{sweet_fantasy}，想想就幸福死了{punctuation}"
+  },
+  {
+    "pattern": "我有很严重的{addiction}，{extreme_scenario}前三秒我也会{addictive_behavior}，{exaggerated_content}{punctuation}"
+  },
+  {
+    "pattern": "{claim}，我{certainty_phrase}{percentage}的人{negative_statement}。{personal_story}，{status_flex}，{ending}{punctuation}"
+  },
+  {
+    "pattern": "虽然我{disclaimer}，但{suggestion}，{useless_detail}，最后{circular_logic}{punctuation}"
+  },
+  {
+    "pattern": "{philosophy}，{twisted_reasoning}，硬要说的话，{forced_connection}，所以{absurd_conclusion}{punctuation}"
+  },
+  {
+    "pattern": "我{self_assessment}，你说什么{echo_pattern}，{never_opposes}，只要你{you_action}他就{he_action}{punctuation}"
+  },
+  {
+    "pattern": "{polite_decline}哈{address}，不好意思，{serious_identity}，{boundary_statement}，希望你理解，但{money_exception}{punctuation}"
+  },
+  {
+    "pattern": "{item}{action}就{mishap}了，我{emotional_reaction}又{irrational_action}，因为{self_mockery_reason}{punctuation}"
+  },
+  {
+    "pattern": "谢谢你{gentle_phrase}，我一个{humble_background}，{life_struggle}，{self_doubt_chain}，还能{gratitude}{punctuation}"
+  },
+  {
+    "pattern": "我感觉我是{delusion_role}，{enumerate_traits}，{final_arrogant_trait}{punctuation}"
+  },
+  {
+    "pattern": "我觉得{comparison_setup}，{importance_statement}，{logical_reasoning}，而{twist_conclusion}{punctuation}"
+  },
+  {
+    "pattern": "你这个{target}太{adjective}了，应该立刻{irrelevant_recipe}，这样{cooking_result}{punctuation}"
+  },
+  {
+    "pattern": "可是我一直都{current_state}啊，{future_fantasy}，我负责{my_duty}你负责{your_duty}，我们就{happy_ending}{punctuation}"
+  },
+  {
+    "pattern": "我有很严重的{problem}，{extreme_situation}我也会{compulsive_action}，{dramatic_description}{punctuation}"
+  },
+  {
+    "pattern": "{bold_statement}，我敢说{high_percentage}的人都{ignorance_claim}。{backstory}，{show_off_details}，{pretentious_ending}{punctuation}"
+  }
+]

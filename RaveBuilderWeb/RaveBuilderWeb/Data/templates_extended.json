@@ -1,0 +1,152 @@
+[
+    {
+        "pattern": "我今天{situation}，{laugh_result}，{metaphor}，{crazy_action}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "{opener_wonder}，{discovery}，我{laugh_state}，{reversal}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "有人说{rumor}，我直接{crazy_action}，{laugh_result}，{metaphor}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "我{mood_state}的时候{crazy_hobby}，{reason}，你们懂个屁，{ending}{punctuation}"
+    },
+    {
+        "pattern": "{person}看到我发疯，{reaction}，但我{persistence}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "刚才{event}，我{laugh_state}，{crazy_action}，{metaphor}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "为什么{opener_question}？{reason}，发疯使我快乐，{ending}{punctuation}"
+    },
+    {
+        "pattern": "我宣布：{declaration}！{reason}，{reversal}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "{time_phrase}，{event}，{laugh_result}，{crazy_action}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "据说{rumor}，所以我{crazy_action}，{laugh_result}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "{opener_laugh}，{laugh_result}，{person}都{reaction}，{reversal}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "我严重怀疑{suspicion}，{reason}，{crazy_action}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "{place}的时候，{event}，{laugh_result}，{metaphor}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "今天我{situation}，{discovery}，{laugh_state}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "有一次{event}，{laugh_result}，{person}以为{misunderstanding}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "我跟你们说，{confession}，{reason}，这就是发疯的魅力，{ending}{punctuation}"
+    },
+    {
+        "pattern": "别问，问就是{excuse}，{reason}，{crazy_action}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "{opener_wonder}，{discovery}，{person}问我{question}，我说{answer}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "你们知道吗，{confession}，{laugh_result}，{reversal}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "昨天{time_phrase}，{event}，{crazy_action}，{person}都吓傻了，{ending}{punctuation}"
+    },
+    {
+        "pattern": "不是，{opener_question}？{reason}，我{laugh_state}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "我{mood_state}的样子{metaphor}，{person}说{comment}，但{persistence}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "{opener_laugh}，我{crazy_action}，{laugh_result}，{person}表示{reaction}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "据我观察，{discovery}，所以{reason}，{crazy_action}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "{place}，{event}，{laugh_result}，{person}以为{misunderstanding}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "你问我{question}？我说{answer}！{reason}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "我现在的状态是：{mood_state}，{crazy_hobby}，{person}不理解，{ending}{punctuation}"
+    },
+    {
+        "pattern": "{time_phrase}发疯的我，{crazy_action}，{laugh_result}，{metaphor}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "有没有人发现，{discovery}，{reason}，{laugh_state}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "实话告诉你们，{confession}，{crazy_action}，{person}都{reaction}了，{ending}{punctuation}"
+    },
+    {
+        "pattern": "听我说，{rumor}，我{laugh_state}，{crazy_action}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "我觉得{opinion}，{reason}，{laugh_result}，{metaphor}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "{opener_wonder}，{event}，{laugh_result}，{person}说{comment}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "谁能告诉我，{opener_question}？{reason}，{crazy_action}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "我今天又{situation}了，{laugh_state}，{reversal}，{person}都看傻了，{ending}{punctuation}"
+    },
+    {
+        "pattern": "说实话，{confession}，{reason}，{laugh_result}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "{place}的我，{crazy_action}，{person}问{question}，{answer}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "我承认，{confession}，但{persistence}，{laugh_result}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "有件事{opener_wonder}，{discovery}，{crazy_action}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "{opener_laugh}，{event}，{laugh_result}，{person}以为我{misunderstanding}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "你们永远不知道，{confession}，{reason}，{crazy_action}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "我{mood_state}时的爱好是{crazy_hobby}，{reason}，{laugh_result}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "{time_phrase}，我在{place}，{event}，{laugh_state}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "重要通知：{declaration}！{reason}，{crazy_action}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "我发现一个秘密，{discovery}，{laugh_result}，{person}都不信，{ending}{punctuation}"
+    },
+    {
+        "pattern": "{person}总说{comment}，但我{persistence}，{reason}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "今日发疯指南：{crazy_hobby}，{reason}，{laugh_result}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "有人问{question}，我的回答是{answer}，{crazy_action}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "我最近迷上了{crazy_hobby}，{reason}，{person}表示{reaction}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "不得不说，{opinion}，{laugh_result}，{crazy_action}，{ending}{punctuation}"
+    }
+]

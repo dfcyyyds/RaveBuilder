@@ -1,0 +1,14 @@
+{
+  "Seed": 0,
+  "CrazyLevel": 0.7,
+  "MinLength": 90,
+  "MaxLength": 150,
+  "PunctuationDensity": 0.3,
+  "RepetitionRate": 0.2,
+  "UseMarkovChain": false,
+  "UseHybridMode": false,
+  "MaxRetryAttempts": 5,
+  "EnableSensitiveFilter": true,
+  "DefaultTemplateCount": 1,
+  "BatchSize": 10
+}

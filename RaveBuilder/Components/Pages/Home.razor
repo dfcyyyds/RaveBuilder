@@ -1,0 +1,369 @@
+@page "/"
+@inject RaveGeneratorService RaveService
+@rendermode @(new InteractiveServerRenderMode(prerender: false))
+
+<div class="dashboard">
+    <!-- 左侧：参数配置面板 -->
+    <aside class="config-panel">
+        <div class="panel-section">
+            <h2><span class="icon">⚙️</span> 生成参数</h2>
+            
+            <div class="config-item">
+                <label>疯狂程度</label>
+                <div class="slider-container">
+                    <input type="range" min="0" max="100" @bind="crazyLevelPercent" @bind:event="oninput" />
+                    <span class="slider-value">@(crazyLevelPercent)%</span>
+                </div>
+            </div>
+
+            <div class="config-item">
+                <label>最小长度</label>
+                <input type="number" min="10" max="100" @bind="config.MinLength" />
+            </div>
+
+            <div class="config-item">
+                <label>最大长度</label>
+                <input type="number" min="50" max="500" @bind="config.MaxLength" />
+            </div>
+
+            <div class="config-item">
+                <label>标点密度</label>
+                <div class="slider-container">
+                    <input type="range" min="0" max="100" @bind="punctuationPercent" @bind:event="oninput" />
+                    <span class="slider-value">@(punctuationPercent)%</span>
+                </div>
+            </div>
+
+            <div class="config-item">
+                <label>重复率</label>
+                <div class="slider-container">
+                    <input type="range" min="0" max="100" @bind="repetitionPercent" @bind:event="oninput" />
+                    <span class="slider-value">@(repetitionPercent)%</span>
+                </div>
+            </div>
+
+            <div class="config-item checkbox-item">
+                <label>
+                    <input type="checkbox" @bind="config.UseMarkovChain" />
+                    使用马尔可夫链
+                </label>
+            </div>
+
+            <div class="config-item checkbox-item">
+                <label>
+                    <input type="checkbox" @bind="config.UseHybridMode" />
+                    混合模式
+                </label>
+            </div>
+
+            <div class="config-item checkbox-item">
+                <label>
+                    <input type="checkbox" @bind="config.EnableSensitiveFilter" />
+                    敏感词过滤
+                </label>
+            </div>
+
+            <div class="config-item">
+                <label>批量数量</label>
+                <input type="number" min="1" max="20" @bind="config.BatchSize" />
+            </div>
+
+            <button class="btn btn-secondary" @onclick="SaveConfig">
+                <span>💾</span> 保存配置
+            </button>
+        </div>
+
+        <div class="panel-section">
+            <h2><span class="icon">📊</span> 模型状态</h2>
+            <div class="status-grid">
+                <div class="status-item">
+                    <span class="status-label">语料数量</span>
+                    <span class="status-value">@corpusCount</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">词链大小</span>
+                    <span class="status-value">@chainSize</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">敏感词库</span>
+                    <span class="status-value">@sensitiveWordCount</span>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- 中间：主内容区 -->
+    <section class="main-content">
+        <div class="action-tabs">
+            <button class="tab @(activeTab == "generate" ? "active" : "")" @onclick="@(() => activeTab = "generate")">
+                <span>✨</span> 生成文案
+            </button>
+            <button class="tab @(activeTab == "train" ? "active" : "")" @onclick="@(() => activeTab = "train")">
+                <span>🧠</span> 训练模型
+            </button>
+            <button class="tab @(activeTab == "crawl" ? "active" : "")" @onclick="@(() => activeTab = "crawl")">
+                <span>🕷️</span> 爬取数据
+            </button>
+        </div>
+
+        @if (activeTab == "generate")
+        {
+            <div class="tab-content generate-panel">
+                <div class="generate-actions">
+                    <button class="btn btn-primary btn-large" @onclick="GenerateSingle" disabled="@isGenerating">
+                        @if (isGenerating)
+                        {
+                            <span class="spinner"></span>
+                            <span>生成中...</span>
+                        }
+                        else
+                        {
+                            <span>🎲</span>
+                            <span>生成一条</span>
+                        }
+                    </button>
+                    <button class="btn btn-accent" @onclick="GenerateBatch" disabled="@isGenerating">
+                        <span>📦</span> 批量生成 (@config.BatchSize 条)
+                    </button>
+                </div>
+
+                <div class="results-container">
+                    @if (generatedTexts.Count == 0 && !isGenerating)
+                    {
+                        <div class="empty-state">
+                            <span class="empty-icon">🎭</span>
+                            <p>点击上方按钮开始发疯！</p>
+                        </div>
+                    }
+                    else
+                    {
+                        @foreach (var (text, index) in generatedTexts.Select((t, i) => (t, i)))
+                        {
+                            <div class="result-card" style="animation-delay: @(index * 0.1)s">
+                                <div class="result-text">@text</div>
+                                <button class="copy-btn" @onclick="() => CopyToClipboard(text)">
+                                    📋 复制
+                                </button>
+                            </div>
+                        }
+                    }
+                </div>
+            </div>
+        }
+        else if (activeTab == "train")
+        {
+            <div class="tab-content train-panel">
+                <div class="info-card">
+                    <h3>🧠 训练马尔可夫链模型</h3>
+                    <p>基于已爬取的语料数据训练马尔可夫链模型，提高生成文案的自然度和多样性。</p>
+                </div>
+
+                <button class="btn btn-primary btn-large" @onclick="TrainModel" disabled="@isTraining">
+                    @if (isTraining)
+                    {
+                        <span class="spinner"></span>
+                        <span>训练中...</span>
+                    }
+                    else
+                    {
+                        <span>🚀</span>
+                        <span>开始训练</span>
+                    }
+                </button>
+
+                @if (!string.IsNullOrEmpty(trainMessage))
+                {
+                    <div class="message-box @(trainSuccess ? "success" : "error")">
+                        @trainMessage
+                    </div>
+                }
+            </div>
+        }
+        else if (activeTab == "crawl")
+        {
+            <div class="tab-content crawl-panel">
+                <div class="info-card">
+                    <h3>🕷️ 爬取抽象文案</h3>
+                    <p>从指定网页爬取抽象文案，扩充语料库。</p>
+                </div>
+
+                <div class="crawl-input">
+                    <input type="text" placeholder="输入要爬取的URL..." @bind="crawlUrl" />
+                    <button class="btn btn-primary" @onclick="StartCrawl" disabled="@isCrawling">
+                        @if (isCrawling)
+                        {
+                            <span class="spinner"></span>
+                        }
+                        else
+                        {
+                            <span>开始爬取</span>
+                        }
+                    </button>
+                </div>
+
+                @if (!string.IsNullOrEmpty(crawlMessage))
+                {
+                    <div class="message-box @(crawlSuccess ? "success" : "error")">
+                        @crawlMessage
+                    </div>
+                }
+
+                <div class="corpus-preview">
+                    <h4>📚 当前语料库预览</h4>
+                    <div class="corpus-list">
+                        @foreach (var text in corpusPreview)
+                        {
+                            <div class="corpus-item">@text</div>
+                        }
+                    </div>
+                </div>
+            </div>
+        }
+    </section>
+</div>
+
+@code {
+    private GenerationConfig config = new();
+    private string activeTab = "generate";
+    private List<string> generatedTexts = new();
+    private List<string> corpusPreview = new();
+    
+    private bool isGenerating = false;
+    private bool isTraining = false;
+    private bool isCrawling = false;
+    
+    private string crawlUrl = "";
+    private string trainMessage = "";
+    private string crawlMessage = "";
+    private bool trainSuccess = false;
+    private bool crawlSuccess = false;
+    
+    private int corpusCount = 0;
+    private int chainSize = 0;
+    private int sensitiveWordCount = 0;
+
+    // 百分比转换属性
+    private int crazyLevelPercent
+    {
+        get => (int)(config.CrazyLevel * 100);
+        set => config.CrazyLevel = value / 100.0;
+    }
+    
+    private int punctuationPercent
+    {
+        get => (int)(config.PunctuationDensity * 100);
+        set => config.PunctuationDensity = value / 100.0;
+    }
+    
+    private int repetitionPercent
+    {
+        get => (int)(config.RepetitionRate * 100);
+        set => config.RepetitionRate = value / 100.0;
+    }
+
+    protected override async Task OnInitializedAsync()
+    {
+        config = await RaveService.LoadConfigAsync();
+        await RefreshStats();
+        await LoadCorpusPreview();
+    }
+
+    private async Task RefreshStats()
+    {
+        var stats = await RaveService.GetStatsAsync();
+        corpusCount = stats.CorpusCount;
+        chainSize = stats.ChainSize;
+        sensitiveWordCount = stats.SensitiveWordCount;
+    }
+
+    private async Task LoadCorpusPreview()
+    {
+        corpusPreview = await RaveService.GetCorpusPreviewAsync(5);
+    }
+
+    private async Task GenerateSingle()
+    {
+        isGenerating = true;
+        generatedTexts.Clear();
+        StateHasChanged();
+
+        var text = await RaveService.GenerateAsync(config);
+        generatedTexts.Add(text);
+        
+        isGenerating = false;
+    }
+
+    private async Task GenerateBatch()
+    {
+        isGenerating = true;
+        generatedTexts.Clear();
+        StateHasChanged();
+
+        var texts = await RaveService.GenerateBatchAsync(config, config.BatchSize);
+        generatedTexts.AddRange(texts);
+        
+        isGenerating = false;
+    }
+
+    private async Task TrainModel()
+    {
+        isTraining = true;
+        trainMessage = "";
+        StateHasChanged();
+
+        try
+        {
+            var result = await RaveService.TrainModelAsync();
+            trainMessage = result.Message;
+            trainSuccess = result.Success;
+            await RefreshStats();
+        }
+        catch (Exception ex)
+        {
+            trainMessage = $"训练失败: {ex.Message}";
+            trainSuccess = false;
+        }
+
+        isTraining = false;
+    }
+
+    private async Task StartCrawl()
+    {
+        if (string.IsNullOrWhiteSpace(crawlUrl))
+        {
+            crawlMessage = "请输入有效的URL";
+            crawlSuccess = false;
+            return;
+        }
+
+        isCrawling = true;
+        crawlMessage = "";
+        StateHasChanged();
+
+        try
+        {
+            var result = await RaveService.CrawlAsync(crawlUrl);
+            crawlMessage = result.Message;
+            crawlSuccess = result.Success;
+            await RefreshStats();
+            await LoadCorpusPreview();
+        }
+        catch (Exception ex)
+        {
+            crawlMessage = $"爬取失败: {ex.Message}";
+            crawlSuccess = false;
+        }
+
+        isCrawling = false;
+    }
+
+    private async Task SaveConfig()
+    {
+        await RaveService.SaveConfigAsync(config);
+    }
+
+    private async Task CopyToClipboard(string text)
+    {
+        // 复制功能需要JS互操作
+    }
+}

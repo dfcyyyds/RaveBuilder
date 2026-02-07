@@ -1,0 +1,92 @@
+[
+    {
+        "pattern": "{absurd_claim}，我敢保证{percentage}的人都不知道{thing}是什么。{story_intro}，{exaggeration}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "谢谢{person}，祝你{blessing_stack}{punctuation}"
+    },
+    {
+        "pattern": "我知道你，你每次{situation}都说{excuse}，{observer}说你{positive_label}，实际上你{truth}{punctuation}"
+    },
+    {
+        "pattern": "{personality}的人需要{solution_type}人民币，{reason}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "以后{action}能{demand}吗，我{innocent_action}结果发现{misunderstanding}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "我必须要{goal}了，{event_intro}，{embarrassing_result}，{self_mockery}{punctuation}"
+    },
+    {
+        "pattern": "虽然我不是{profession}，但我还是要{action}，{waste_advice}，因为我一开始就说过了，我不是{profession}{punctuation}"
+    },
+    {
+        "pattern": "{topic}，{absurd_interpretation}，在中国传统文化中，{forced_explanation}，{ridiculous_conclusion}{punctuation}"
+    },
+    {
+        "pattern": "你不妨试着{suggestion}，{trait_description}，{benefit}，只要你{condition}，他就{response}{punctuation}"
+    },
+    {
+        "pattern": "不{refuse_action}哈{address}，不好意思，我{identity_claim}，我平时{normal_behavior}已经是最大的尺度了，希望你理解，但{accept_condition}我能接受，{extent}{punctuation}"
+    },
+    {
+        "pattern": "{food}还没{action}就{accident}了，我{reaction}又{contradictory_action}了，因为{absurd_reason}{punctuation}"
+    },
+    {
+        "pattern": "谢谢你没有{negative_action}我，我一个{humble_identity}，在{lowly_work}，在这个世界里{self_deprecation}，{grateful}{punctuation}"
+    },
+    {
+        "pattern": "我感觉我是{fantasy_identity}，第一我{trait1}，第二我{trait2}，第三{trait3}，第四{trait4}，第五{arrogant_claim}{punctuation}"
+    },
+    {
+        "pattern": "我觉得跟{thing1}比起来，一个人的{thing2}更为重要，{reasoning}，而{thing1}正人就只能成为我的{relationship}了{punctuation}"
+    },
+    {
+        "pattern": "你这个{topic}太过火了，应该立刻{cooking_steps}，这样一道美味的{dish}就做好了{punctuation}"
+    },
+    {
+        "pattern": "可是我一直都在{hobby}啊，到时候你来我家，我负责{my_role}你负责{your_role}，我们就{sweet_fantasy}，想想就幸福死了{punctuation}"
+    },
+    {
+        "pattern": "我有很严重的{addiction}，{extreme_scenario}前三秒我也会{addictive_behavior}，{exaggerated_content}{punctuation}"
+    },
+    {
+        "pattern": "{claim}，我{certainty_phrase}{percentage}的人{negative_statement}。{personal_story}，{status_flex}，{ending}{punctuation}"
+    },
+    {
+        "pattern": "虽然我{disclaimer}，但{suggestion}，{useless_detail}，最后{circular_logic}{punctuation}"
+    },
+    {
+        "pattern": "{philosophy}，{twisted_reasoning}，硬要说的话，{forced_connection}，所以{absurd_conclusion}{punctuation}"
+    },
+    {
+        "pattern": "我{self_assessment}，你说什么{echo_pattern}，{never_opposes}，只要你{you_action}他就{he_action}{punctuation}"
+    },
+    {
+        "pattern": "{polite_decline}哈{address}，不好意思，{serious_identity}，{boundary_statement}，希望你理解，但{money_exception}{punctuation}"
+    },
+    {
+        "pattern": "{item}{action}就{mishap}了，我{emotional_reaction}又{irrational_action}，因为{self_mockery_reason}{punctuation}"
+    },
+    {
+        "pattern": "谢谢你{gentle_phrase}，我一个{humble_background}，{life_struggle}，{self_doubt_chain}，还能{gratitude}{punctuation}"
+    },
+    {
+        "pattern": "我感觉我是{delusion_role}，{enumerate_traits}，{final_arrogant_trait}{punctuation}"
+    },
+    {
+        "pattern": "我觉得{comparison_setup}，{importance_statement}，{logical_reasoning}，而{twist_conclusion}{punctuation}"
+    },
+    {
+        "pattern": "你这个{target}太{adjective}了，应该立刻{irrelevant_recipe}，这样{cooking_result}{punctuation}"
+    },
+    {
+        "pattern": "可是我一直都{current_state}啊，{future_fantasy}，我负责{my_duty}你负责{your_duty}，我们就{happy_ending}{punctuation}"
+    },
+    {
+        "pattern": "我有很严重的{problem}，{extreme_situation}我也会{compulsive_action}，{dramatic_description}{punctuation}"
+    },
+    {
+        "pattern": "{bold_statement}，我敢说{high_percentage}的人都{ignorance_claim}。{backstory}，{show_off_details}，{pretentious_ending}{punctuation}"
+    }
+]
